@@ -3,67 +3,8 @@
 <!--StartFragment--><html><head></head><body><h1>SketchyStore Wiki Documentation</h1>
 <p>Welcome to the comprehensive documentation for <strong>SketchyStore</strong> - a modern, responsive e-commerce platform built with React and Firebase.</p>
 <hr>
-<h2>📚 Table of Contents</h2>
-<h3>🚀 Getting Started</h3>
-<ul>
-<li><a href="./Home">Home</a> - Project overview and quick start</li>
-<li><a href="https://claude.ai/chat/Installation-Guide">Installation Guide</a> - Step-by-step setup</li>
-<li><a href="https://claude.ai/chat/Environment-Setup">Environment Setup</a> - Configuration and environment variables</li>
-<li><a href="https://claude.ai/chat/Deployment">Deployment</a> - Production deployment guide</li>
-</ul>
-<h3>🏗️ Architecture &amp; Design</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Project-Structure">Project Structure</a> - File organization and architecture</li>
-<li><a href="https://claude.ai/chat/State-Management">State Management</a> - Redux store and data flow</li>
-<li><a href="https://claude.ai/chat/Component-Architecture">Component Architecture</a> - Component design patterns</li>
-<li><a href="https://claude.ai/chat/Routing-System">Routing System</a> - Navigation and route protection</li>
-</ul>
-<h3>🛠️ Development Guide</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Development-Workflow">Development Workflow</a> - Best practices and conventions</li>
-<li><a href="https://claude.ai/chat/Adding-New-Features">Adding New Features</a> - Feature development guide</li>
-<li><a href="https://claude.ai/chat/Testing-Strategy">Testing Strategy</a> - Testing approach and tools</li>
-<li><a href="https://claude.ai/chat/Code-Style-Guide">Code Style Guide</a> - Coding standards and linting</li>
-</ul>
-<h3>🔧 API &amp; Integrations</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Firebase-Integration">Firebase Integration</a> - Authentication and Firestore setup</li>
-<li><a href="https://claude.ai/chat/External-APIs">External APIs</a> - Third-party API integrations</li>
-<li><a href="https://claude.ai/chat/Authentication-System">Authentication System</a> - User auth implementation</li>
-<li><a href="https://claude.ai/chat/Database-Schema">Database Schema</a> - Firestore data structure</li>
-</ul>
-<h3>🎨 UI/UX Documentation</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Design-System">Design System</a> - Colors, typography, and components</li>
-<li><a href="https://claude.ai/chat/Responsive-Design">Responsive Design</a> - Mobile-first approach</li>
-<li><a href="https://claude.ai/chat/Component-Library">Component Library</a> - Reusable UI components</li>
-<li><a href="https://claude.ai/chat/User-Experience-Flow">User Experience Flow</a> - User journey mapping</li>
-</ul>
-<h3>🔍 Features Documentation</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Product-Management">Product Management</a> - Product catalog and search</li>
-<li><a href="https://claude.ai/chat/Shopping-Cart">Shopping Cart</a> - Cart functionality and persistence</li>
-<li><a href="https://claude.ai/chat/User-Dashboard">User Dashboard</a> - Profile and account management</li>
-<li><a href="https://claude.ai/chat/Order-System">Order System</a> - Checkout and order tracking</li>
-<li><a href="https://claude.ai/chat/Wishlist-Feature">Wishlist Feature</a> - Wishlist implementation</li>
-</ul>
-<h3>🐛 Troubleshooting &amp; FAQ</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Common-Issues">Common Issues</a> - Frequently encountered problems</li>
-<li><a href="https://claude.ai/chat/FAQ">FAQ</a> - Frequently asked questions</li>
-<li><a href="https://claude.ai/chat/Performance-Optimization">Performance Optimization</a> - Optimization techniques</li>
-<li><a href="https://claude.ai/chat/Browser-Compatibility">Browser Compatibility</a> - Supported browsers</li>
-</ul>
-<h3>🤝 Contributing</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Contributing-Guide">Contributing Guide</a> - How to contribute</li>
-<li><a href="https://claude.ai/chat/Code-Review-Process">Code Review Process</a> - Review guidelines</li>
-<li><a href="https://claude.ai/chat/Issue-Templates">Issue Templates</a> - Bug reports and feature requests</li>
-<li><a href="https://claude.ai/chat/Release-Process">Release Process</a> - Version management and releases</li>
-</ul>
-<hr>
-<h2>🏠 Home Page Content</h2>
-<h3>Project Overview</h3>
+
+<h2>Project Overview</h2>
 <p><strong>SketchyStore</strong> is a full-stack e-commerce application that demonstrates modern web development practices using React, Firebase, and Redux. The application provides a complete online shopping experience with user authentication, product management, shopping cart functionality, and order tracking.</p>
 <h3>Key Features</h3>
 <h4>🛍️ E-commerce Core</h4>
