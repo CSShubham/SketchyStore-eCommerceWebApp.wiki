@@ -6,7 +6,7 @@
 <h2>📚 Table of Contents</h2>
 <h3>🚀 Getting Started</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Home">Home</a> - Project overview and quick start</li>
+<li><a href="./Home">Home</a> - Project overview and quick start</li>
 <li><a href="https://claude.ai/chat/Installation-Guide">Installation Guide</a> - Step-by-step setup</li>
 <li><a href="https://claude.ai/chat/Environment-Setup">Environment Setup</a> - Configuration and environment variables</li>
 <li><a href="https://claude.ai/chat/Deployment">Deployment</a> - Production deployment guide</li>
